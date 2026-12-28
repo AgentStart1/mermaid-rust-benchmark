@@ -26,6 +26,8 @@ concurrency:
 jobs:
   benchmark:
     uses: ./.github/workflows/benchmark.yml
+    with:
+      publish-report: true
 
   deploy:
     permissions:
